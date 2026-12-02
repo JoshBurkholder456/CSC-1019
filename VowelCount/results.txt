@@ -1,0 +1,7 @@
+The vowel A shows up 11964 times 
+The vowel E shows up 18870 times 
+The vowel I shows up 9482 times 
+The vowel O shows up 11134 times 
+The vowel U shows up 4200 times 
+
+Total Vowels: 55650
